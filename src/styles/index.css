@@ -9,3 +9,37 @@
     import 'relative/path/to/stylesheet.scss';
 
 */
+
+.top {
+    padding: 5rem 0.5rem; 
+}
+
+/* .semaforo {
+    width: 7rem;
+} */
+.semaforo > div {
+    padding: 3rem;
+    border-radius: 100%;
+}
+.red {
+    background-color: red;
+}
+.yellow {
+    background-color: yellow;
+}
+.green {
+    background-color: green;
+}
+
+.red-light {
+    background-color: red;
+    box-shadow: -2px -12px 115px 75px rgba(246,255,86,0.47);
+}
+.yellow-light {
+    background-color: yellow;
+    box-shadow: -2px -12px 115px 75px rgba(246,255,86,0.47);
+}
+.green-light {
+    background-color: green;
+    box-shadow: -2px -12px 115px 75px rgba(246,255,86,0.47);
+}
